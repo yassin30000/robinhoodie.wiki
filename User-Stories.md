@@ -46,6 +46,7 @@
     * My portfolio should be displayed with a line graph, which should be able to be updated through various historical time points (i.e. 1D, 1W, 1M
     * My portfolio page should show my buying power (uninvested cash)
     * My portfolio should show my stock holdings with: stock ticker symbol, number of shares owned, and daily percent change.
+  * See the most recent user opinions on stocks
 * From my account, I should be able to:
   * Add money to my account from my bank account
   * Withdraw money from my account to my bank account
