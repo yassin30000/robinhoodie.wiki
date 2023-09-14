@@ -70,3 +70,21 @@
     * I should be able to delete my opinions for the stock
 
 ## Watchlists
+
+* After logging in, I want to be able to:
+  * See my watchlists of stocks
+    * My watchlists should include lists of stocks that I have favorited
+    * Clicking on a stock in my watchlist should take me to the stock details page
+  * Create new watchlists 
+  * Edit the watchlist name
+  * Add stocks to any existing watchlists
+  * Delete stocks from any existing watchlists
+  * Delete watchlists
+
+## Search 
+
+* I want to be able to use the search function to search for any stocks by name or ticker
+
+
+
+
