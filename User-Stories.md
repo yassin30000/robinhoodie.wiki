@@ -37,3 +37,36 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
+
+## Portfolio
+
+* After logging in, I want to be able to:
+  * See my portfolio of stock holdings from the landing page after Login. 
+    * My portfolio should include the total market value (stock holdings + uninvested cash)
+    * My portfolio should be displayed with a line graph, which should be able to be updated through various historical time points (i.e. 1D, 1W, 1M
+    * My portfolio page should show my buying power (uninvested cash)
+    * My portfolio should show my stock holdings with: stock ticker symbol, number of shares owned, and daily percent change.
+* From my account, I should be able to:
+  * Add money to my account from my bank account
+  * Withdraw money from my account to my bank account
+  * Buy whole or fractional shares of stocks. I want these stocks to be added to my portfolio after purchasing.
+  * Sell whole or fractional shares of stocks. 
+
+## Stock Details
+
+* After clicking on a stock, I want to be able to see stock details, which include:
+  * Current price of the stock and percent change as of market open
+  * A line graph showing price fluctuation
+  * If I own any of the stock, I want to see my position on the stock, including:
+    * Number of shares owned
+    * Total market value
+    * Average cost per share
+    * Portfolio diversity
+    * Today's return
+  * Small paragraph of company detail
+  * Each stock should have "Opinions" generated from users
+    * I should be able to add opinions for the stock
+    * I should be able to edit my opinions for the stock
+    * I should be able to delete my opinions for the stock
+
+## Watchlists
