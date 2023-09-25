@@ -10,10 +10,10 @@
 5. Logged out users are directed to the login page.
 
 ## Portfolio (FULL CRUD)
-1. Users should be able to view their portfolio (READ)
-2. User should be able to buy a stock (CREATE / UPDATE)
-3. User should be ably to sell a stock (UPDATE / DELETE)
-4. Users should be able to add and withdraw money from their account
+1. Users should be able to add money to their portfolio (CREATE)
+2. Users should be able to view how much their portfolio is worth (READ)
+3. Users should be able to buy and sell stocks (UPDATE)
+4. Users should be able to withdraw money from their portfolio (DELETE)
 
 ## Opinions (FULL CRUD)
 1. Users can add opinions for specific stocks (CREATE)
