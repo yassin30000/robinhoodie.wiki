@@ -1,6 +1,6 @@
 # MVP List
 
-### Robinhoodie, a Robinhood clone, is a website for users to facilitate commission-free trades of stocks, exchange-traded funds and cryptocurrencies.
+### Robinhoodie, a Robinhood clone, is a website for users to facilitate commission-free trades of stocks, view stocks, and post opinions.
 
 ## Users
 1. New account creation, log in, log out, and guest/demo login
