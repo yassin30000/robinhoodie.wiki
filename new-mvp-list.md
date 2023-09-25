@@ -3,12 +3,11 @@
 ### Robinhoodie, a Robinhood clone, is a website for users to facilitate commission-free trades of stocks, view stocks, and post opinions.
 
 ## Users
-1. New account creation, log in, log out, and guest/demo login
-2. Users can sign up, log in, and log out
-3. Users can use a demo log in to try the site
-4. Users can’t user certain features without logging in (like buying or selling stocks).
-5. Logged in users are directed to their profile page which displays their portfolio and their watchlist (if it exist).
-6. Logged out users are directed to the login page.
+1. Users can sign up, log in, and log out
+2. Users can use a demo log in to test site features
+3. Users can’t user certain features without logging in (like buying or selling stocks).
+4. Logged in users are directed to the landing page which displays their portfolio and their watchlist s
+5. Logged out users are directed to the login page.
 
 ## Portfolio
 1. Users should be able to view their portfolio (READ)
