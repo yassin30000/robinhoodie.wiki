@@ -16,14 +16,14 @@
 4. Users should be able to add and withdraw money from their account
 
 ## Opinions (FULL CRUD)
-1. Users should be able to view all opinions and their own opinions (READ)
-2. Users can add opinions for specific stocks (CREATE)
+1. Users can add opinions for specific stocks (CREATE)
+2. Users should be able to view all opinions and their own opinions (READ)
 3. Users can edit opinions for specific stocks (UPDATE)
 4. Users can delete their opinions for specific stocks (DELETE)
 
 ## Watchlists (FULL CRUD)
-1. Users should be able to view all of their watchlists (READ)
-2. Users should be able to create a new watchlist (CREATE)
+1. Users should be able to create a new watchlist (CREATE)
+2. Users should be able to view all of their watchlists (READ)
 3. Users should be able to update the name of their watchlist (UPDATE)
 4. Users should be able to delete a watchlist (DELETE)
 
@@ -34,7 +34,7 @@
 4. Users should be able to remove a stock from any watchlist (DELETE)
 
 ## Search (HALF CRUD)
-1. Users should be able to search a stock (UPDATE)
-2. Users should be able to view the stocks ticker symbol (READ)
+1. Users should be able to view the stocks ticker symbol (READ)
+2. Users should be able to search a stock (UPDATE)
 3. Users should be able to remove their search (DELETE)
 
