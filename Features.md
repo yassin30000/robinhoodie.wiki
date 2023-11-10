@@ -1,4 +1,4 @@
-# MVP List
+# Features
 
 ### Robinhoodie, a Robinhood clone, is a website for users to facilitate commission-free trades of stocks, view stocks, and post opinions.
 
@@ -38,3 +38,6 @@
 2. Users should be able to search a stock (UPDATE)
 3. Users should be able to remove their search (DELETE)
 
+## Planned Features
+1. Provide realtime stock news through stock news API.
+2. Add user profile that shows a summary / snapshot of account, including stocks own, current value of holdings, and portfolio value.
